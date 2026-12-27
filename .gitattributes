@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.png binary
+*.gif binary
+*.mp4 binary
+*.wav binary
+*.ico binary
+*.icns binary
+*.dll binary
+windows/sdk/* -text
+windows/使用说明.txt -text

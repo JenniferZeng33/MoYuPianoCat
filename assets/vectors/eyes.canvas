@@ -1,0 +1,3 @@
+  if(skin)disk(px,py,23,skin===2||skin===7&&!j?'#78bfe0':'#f3ba57');
+  disk(px,py,skin?14:23,skin?'#74767d':'#a19d9a');
+  disk(gx,gy,4.6,'white');

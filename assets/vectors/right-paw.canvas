@@ -1,0 +1,17 @@
+    const arm=new Path2D();
+    arm.moveTo(68,161);
+    arm.bezierCurveTo(69+reach*.08,175,tip+22,185,tip+17,204);
+    arm.bezierCurveTo(tip+14,222,tip-14,223,tip-16,209);
+    arm.bezierCurveTo(tip-18,197,45+reach*.18,193,38,178);
+    const base=({1:'#ffbb68',2:'#684a3d',3:'#c3cfd9',4:'#c6956e',5:'#869bab'})[skin]||'white';
+    const stripe=({1:'#d67936',3:'#5f7489',4:'#704c3e'})[skin];
+    const fill=new Path2D(arm);fill.lineTo(31,161);fill.closePath();
+    bc.fillStyle=base;bc.fill(fill);
+    if(stripe){
+      bc.save();bc.clip(fill);bc.fillStyle=stripe;
+      bc.beginPath();bc.moveTo(31,164);bc.quadraticCurveTo(53,173,76,164);bc.lineTo(78,168);
+      bc.quadraticCurveTo(55,178,31,169);bc.fill();
+      bc.fillStyle='white';bc.beginPath();bc.moveTo(20,188);
+      bc.quadraticCurveTo(58+reach*.5,179,140,185);bc.lineTo(140,225);bc.lineTo(20,225);bc.fill();bc.restore();
+    }
+    bc.strokeStyle='#402a1d';bc.lineWidth=5.8;bc.lineCap='round';bc.stroke(arm);

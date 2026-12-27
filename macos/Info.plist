@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>local.moyu.PianoCat</string>
+<key>CFBundleDisplayName</key><string>摸鱼弹琴猫</string>
+<key>CFBundleName</key><string>摸鱼弹琴猫</string>
+<key>CFBundleExecutable</key><string>MoYuCat</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.7.0</string>
+<key>CFBundleVersion</key><string>13</string>
+<key>CFBundleIconFile</key><string>Cat.icns</string>
+<key>LSMinimumSystemVersion</key><string>13.0</string>
+<key>LSUIElement</key><true/>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSInputMonitoringUsageDescription</key><string>仅在你开启跨应用打字响应后，按字母、数字、符号及功能键等让猫弹琴并短暂显示键帽。不读取文本，不保存或发送按键。</string>
+</dict></plist>

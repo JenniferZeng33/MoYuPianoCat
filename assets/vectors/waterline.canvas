@@ -1,0 +1,5 @@
+  const path=new Path2D();
+  path.moveTo(20,75+swell);
+  path.bezierCurveTo(86,39+swell,160+drift,92-swell,236+drift,68+2.8*Math.sin(t*1.14));
+  path.bezierCurveTo(309+drift,45+swell,392,89-swell,453,62+swell);
+  surface=new Path2D(path);surface.lineTo(453,410);surface.lineTo(20,410);surface.closePath();

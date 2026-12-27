@@ -1,0 +1,2 @@
+          dot(cx,cy,23*unit,blue);ctx.strokeStyle='white';ctx.lineWidth=6*unit;ctx.lineCap='round';
+          ctx.beginPath();ctx.moveTo(cx-10*unit,cy);ctx.lineTo(cx-2*unit,cy+8*unit);ctx.lineTo(cx+12*unit,cy-9*unit);ctx.stroke();
